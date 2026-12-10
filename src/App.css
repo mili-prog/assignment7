@@ -1,0 +1,77 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+.login-container {
+  width: 350px;
+  margin: 100px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #ccc;
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #2563eb;
+}
+
+.login-container input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.remember input {
+  width: auto;
+}
+
+.login-container button,
+.dashboard button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-container button:hover,
+.dashboard button:hover {
+  background: #1d4ed8;
+}
+
+.error {
+  color: red;
+}
+
+.dashboard {
+  max-width: 450px;
+  margin: 100px auto;
+  padding: 35px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #ccc;
+}
+
+.dashboard h1 {
+  color: #2563eb;
+}
